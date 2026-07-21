@@ -165,3 +165,12 @@ bus-ticket-system/
 - To reset to a clean state, just re-import `database.sql`.
 
 Enjoy the ride. 🚌
+
+<p align="center">
+   <img src="./1.png" alt="Hospital SMS">
+   <img src="./2.png" alt="Hospital SMS">
+   <img src="./3.png" alt="Hospital SMS">
+   <img src="./4.png" alt="Hospital SMS">
+   <img src="./5.png" alt="Hospital SMS">
+</p>
+

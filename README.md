@@ -174,6 +174,3 @@ Enjoy the ride. 🚌
    <img src="./4.png" alt="Hospital SMS">
    <img src="./5.png" alt="Hospital SMS">
 </p>
-
-
-Still under progress
